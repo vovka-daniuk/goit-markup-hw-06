@@ -112,4 +112,8 @@
   .mobile-menu {
     display: none;
   }
+
+  .mobile-menu.is-open {
+    display: none;
+  }
 }
